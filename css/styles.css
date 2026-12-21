@@ -321,3 +321,8 @@ body.has-pointer .spotlight{opacity:1}
   .ca-chip .ca-value{white-space:normal;word-break:break-all;font-size:12.5px}
   .ca-chip .btn-copy{grid-column:1 / -1;width:100%;justify-content:center;margin-left:0}
 }
+
+/* Force all 4 token action buttons onto one balanced row */
+.token-ca-actions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;width:100%}
+.token-ca-actions .btn{width:100%;justify-content:center;padding:11px 8px;font-size:13px;white-space:nowrap}
+@media (max-width:960px){.token-ca-actions{grid-template-columns:repeat(2,minmax(0,1fr))}}
