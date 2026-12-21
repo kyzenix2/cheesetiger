@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>치즈호랑이 ($Cheese) | The Glowing Cheese Tiger Cat on Ethereum</title>
+  <meta name="description" content="치즈호랑이 ($Cheese) is the viral glowing orange-and-white loaf cat, the Cheese Tiger cat. Launching on Ethereum as an ERC-20 token. Contract address: TBA." />
+  <meta property="og:title" content="치즈호랑이 ($Cheese) on Ethereum" />
+  <meta property="og:description" content="The viral glowing Cheese Tiger cat is coming to Ethereum. CA: TBA." />
+  <meta property="og:image" content="brand/cheese-banner-1500x500.png" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0a0705" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=JetBrains+Mono:wght@400;600;700&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="bg" aria-hidden="true">
+    <div class="mesh mesh-a"></div>
+    <div class="mesh mesh-b"></div>
+    <div class="mesh mesh-c"></div>
+    <div class="grid-lines"></div>
+    <canvas id="embers"></canvas>
+    <div class="spotlight" id="spotlight"></div>
+  </div>
+
+  <header class="nav-wrap">
+    <nav class="nav glass" aria-label="Main">
+      <a class="brand" href="#top" aria-label="Home">
+        <img src="assets/logo.png" alt="치즈호랑이 logo" width="40" height="40" />
+        <span class="brand-text"><span class="kr">치즈호랑이</span><span class="brand-tick">$Cheese</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="#story">Story</a>
+        <a href="#glow">Glow Lab</a>
+        <a href="#token">Token</a>
+        <a href="#how">How to Buy</a>
+      </div>
+      <div class="nav-actions">
+        <a class="social-link icon-btn" data-social="x" href="#" target="_blank" rel="noopener" aria-label="X" hidden>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a class="social-link icon-btn" data-social="telegram" href="#" target="_blank" rel="noopener" aria-label="Telegram" hidden>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21.94 4.3 18.9 19.1c-.23 1.02-.84 1.27-1.7.79l-4.7-3.46-2.27 2.18c-.25.25-.46.46-.94.46l.34-4.78 8.7-7.86c.38-.34-.08-.53-.59-.19L6.98 13.02l-4.63-1.45c-1.01-.31-1.03-1.01.21-1.49L20.64 3.3c.84-.31 1.57.19 1.3 1z"/></svg>
+        </a>
+        <a class="btn btn-primary btn-sm" href="#token">
+          <span>CA: <span class="ca-short">TBA</span></span>
+        </a>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+    <div class="mobile-menu glass" id="mobileMenu" hidden>
+      <a href="#story">Story</a>
+      <a href="#glow">Glow Lab</a>
+      <a href="#token">Token</a>
+      <a href="#how">How to Buy</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow reveal">
+          <span class="pulse-dot"></span>
+          <svg viewBox="0 0 32 32" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M16 0l-.3.9v20.6l.3.3 7.9-4.7z"/><path d="M16 0L8.1 17.1l7.9 4.7z" opacity=".6"/><path d="M16 23.6l-.2.2v7.9l.2.5 7.9-11.1z" /><path d="M16 32.2v-8.6l-7.9-4.5z" opacity=".6"/><path d="M16 21.8l7.9-4.7L16 13.6z" opacity=".2"/><path d="M8.1 17.1l7.9 4.7v-8.2z" opacity=".6"/></svg>
+          Launching on Ethereum <span class="sep">/</span> ERC-20
+        </div>
+        <h1 class="hero-title reveal">
+          <span class="kr hero-kr">치즈호랑이</span>
+          <span class="hero-sub"><span class="grad">$Cheese</span> <span class="hero-sub-txt">The glowing Cheese Tiger cat.</span></span>
+        </h1>
+        <p class="hero-lead reveal">A tiny orange-and-white loaf kitten with a fiery orange aura took over Instagram and became the next big cat runner. Now the Cheese Tiger is coming to Ethereum.</p>
+        <div class="hero-cta reveal">
+          <a class="btn btn-primary" href="#how">
+            How to Buy
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#story">Meet the Cat</a>
+        </div>
+        <div class="ca-chip glass reveal" id="caChip">
+          <span class="ca-label">CA</span>
+          <code class="ca-value" data-ca>TBA</code>
+          <span class="ca-note" data-ca-note>Launching on Ethereum</span>
+          <button class="btn-copy" data-copy disabled aria-disabled="true">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+            <span data-copy-label>Copy CA</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-art reveal">
+        <div class="art-frame tilt" id="heroArt">
+          <img src="assets/hero.webp" alt="The glowing orange-and-white Cheese Tiger loaf cat sitting on a dirt path" width="1024" height="1024" />
+          <div class="art-ring" aria-hidden="true"></div>
+          <div class="float-tag glass tag-1">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1 3 4 4.5 4 8a4 4 0 0 1-8 0c0-1.5.6-2.6 1.3-3.6C9.6 8.6 11 7 12 3z"/><path d="M12 21a6 6 0 0 0 6-6c0-1.2-.3-2.2-.8-3.2"/></svg>
+            Orange aura: ON
+          </div>
+          <div class="float-tag glass tag-2">
+            <span class="mono">$Cheese</span> on Ethereum
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="kr">치즈호랑이</span><i></i><span>$Cheese</span><i></i><span>Cheese Tiger Cat</span><i></i><span>Ethereum</span><i></i><span>Loaf Mode</span><i></i><span>Orange Aura</span><i></i>
+        <span class="kr">치즈호랑이</span><i></i><span>$Cheese</span><i></i><span>Cheese Tiger Cat</span><i></i><span>Ethereum</span><i></i><span>Loaf Mode</span><i></i><span>Orange Aura</span><i></i>
+      </div>
+    </div>
+
+    <!-- STORY BENTO -->
+    <section class="section" id="story">
+      <div class="section-head reveal">
+        <span class="kicker">The Story</span>
+        <h2>One tiny loaf. <span class="grad">One giant glow.</span></h2>
+        <p>The real story behind <span class="kr">치즈호랑이</span>, the Cheese Tiger cat.</p>
+      </div>
+
+      <div class="bento">
+        <article class="card glass bento-a tilt reveal">
+          <div class="card-media">
+            <img src="assets/wide.webp" alt="The Cheese Tiger cat glowing orange on a dirt path at dusk" width="1280" height="720" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Origin</span>
+            <h3>The Cheese Tiger cat</h3>
+            <p>"Cheese Tiger" is the name behind a hugely popular cat account on Instagram, known for its tiny, round, food-loving orange kitten. The chubby loaf pose and big round eyes made the cat a favorite of internet cat lovers everywhere.</p>
+          </div>
+        </article>
+
+        <article class="card glass bento-b reveal">
+          <div class="stat-icon">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2 0 3.5 1 4.3 2.3l1 1.5 1-1.5c.8-1.3 2.3-2.3 4.3-2.3 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z"/></svg>
+          </div>
+          <div class="big-num grad">1M</div>
+          <h3>Likes in 12 hours</h3>
+          <p>A single Instagram post with this cat reached 1 million likes in just 12 hours, and the hunt for the next cat runner was on.</p>
+        </article>
+
+        <article class="card glass bento-c reveal">
+          <span class="card-tag">The Look</span>
+          <h3>Loaf mode, aura on</h3>
+          <p>Round body, tucked paws, orange tabby stripes on top, white muzzle and chest, pale blue eyes, and a bright orange glow tracing its outline. Part kitten, part tiger, fully loaf.</p>
+          <div class="chips">
+            <span>Loaf pose</span><span>Orange aura</span><span>Cheese tabby</span><span>Tiger spirit</span>
+          </div>
+        </article>
+
+        <article class="card glass bento-d reveal">
+          <div class="card-media tall">
+            <img src="assets/studio.webp" alt="The glowing Cheese Tiger loaf cat in a futuristic glass studio" width="1024" height="1024" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Next Stop</span>
+            <h3>From viral cat to Ethereum</h3>
+            <p><span class="kr">치즈호랑이</span> (<span class="mono">$Cheese</span>) brings the glowing Cheese Tiger cat to Ethereum as an ERC-20 token. The contract address will be posted here as soon as it launches.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- GLOW LAB -->
+    <section class="section" id="glow">
+      <div class="section-head reveal">
+        <span class="kicker">Interactive</span>
+        <h2>Glow Lab: <span class="grad">charge the aura</span></h2>
+        <p>Tap the cat to power up its orange glow. Reach maximum aura to unlock Tiger Mode.</p>
+      </div>
+
+      <div class="lab glass reveal">
+        <div class="lab-stage" id="labStage" data-level="0">
+          <div class="lab-aura" aria-hidden="true"></div>
+          <button class="lab-cat" id="labCat" aria-label="Tap the cat to charge the aura">
+            <img src="assets/hero.webp" alt="Glowing Cheese Tiger cat" width="1024" height="1024" loading="lazy" />
+          </button>
+          <div class="lab-burst" id="labBurst" aria-hidden="true"></div>
+        </div>
+        <div class="lab-panel">
+          <div class="lab-row">
+            <span class="lab-label">Aura level</span>
+            <span class="lab-status mono" id="labStatus">Loaf Mode</span>
+          </div>
+          <div class="meter" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="labMeter">
+            <div class="meter-fill" id="labFill"></div>
+            <div class="meter-ticks" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+          </div>
+          <div class="lab-stats">
+            <div><span class="lab-num mono" id="labPct">0%</span><span class="lab-cap">Charged</span></div>
+            <div><span class="lab-num mono" id="labTaps">0</span><span class="lab-cap">Taps</span></div>
+            <div><span class="lab-num mono" id="labBest">0%</span><span class="lab-cap">Best</span></div>
+          </div>
+          <div class="lab-actions">
+            <button class="btn btn-primary" id="labCharge">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg>
+              Charge Aura
+            </button>
+            <button class="btn btn-ghost" id="labReset">Reset</button>
+          </div>
+          <p class="lab-hint">The aura slowly cools down, so keep tapping.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOKEN -->
+    <section class="section" id="token">
+      <div class="section-head reveal">
+        <span class="kicker">Token</span>
+        <h2><span class="grad">$Cheese</span> on Ethereum</h2>
+        <p>Always verify the contract address from official channels before you buy.</p>
+      </div>
+
+      <div class="token-grid">
+        <div class="card glass token-ca reveal">
+          <span class="card-tag">Contract Address</span>
+          <div class="token-ca-box">
+            <code data-ca>TBA</code>
+          </div>
+          <p class="token-ca-note" data-ca-note>CA: TBA. Launching on Ethereum.</p>
+          <div class="token-ca-actions">
+            <button class="btn btn-primary" data-copy disabled aria-disabled="true">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <span data-copy-label>Copy CA</span>
+            </button>
+            <a class="btn btn-ghost trade-link" data-trade="uniswap" href="#" target="_blank" rel="noopener" hidden>Trade on Uniswap</a>
+            <a class="btn btn-ghost trade-link" data-trade="dexscreener" href="#" target="_blank" rel="noopener" hidden>DexScreener</a>
+            <a class="btn btn-ghost trade-link" data-trade="etherscan" href="#" target="_blank" rel="noopener" hidden>Etherscan</a>
+          </div>
+        </div>
+
+        <div class="token-specs">
+          <div class="card glass spec reveal"><span class="spec-k">Name</span><span class="spec-v kr">치즈호랑이</span></div>
+          <div class="card glass spec reveal"><span class="spec-k">Ticker</span><span class="spec-v mono">$Cheese</span></div>
+          <div class="card glass spec reveal"><span class="spec-k">Chain</span><span class="spec-v">Ethereum</span></div>
+          <div class="card glass spec reveal"><span class="spec-k">Standard</span><span class="spec-v">ERC-20</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW TO BUY -->
+    <section class="section" id="how">
+      <div class="section-head reveal">
+        <span class="kicker">Guide</span>
+        <h2>How to buy <span class="grad">$Cheese</span></h2>
+      </div>
+      <div class="steps">
+        <article class="card glass step reveal">
+          <span class="step-n mono">01</span>
+          <div class="step-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M16 12h3"/><path d="M3 9h18"/></svg></div>
+          <h3>Set up an Ethereum wallet</h3>
+          <p>Install an Ethereum-compatible wallet such as MetaMask or Rabby and keep your recovery phrase safe.</p>
+        </article>
+        <article class="card glass step reveal">
+          <span class="step-n mono">02</span>
+          <div class="step-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 5 12l7 4 7-4z"/><path d="m5 13.5 7 4 7-4"/></svg></div>
+          <h3>Get ETH</h3>
+          <p>Add ETH on Ethereum Mainnet to your wallet. You will need it for the swap and for gas fees.</p>
+        </article>
+        <article class="card glass step reveal">
+          <span class="step-n mono">03</span>
+          <div class="step-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+          <h3>Paste the official CA</h3>
+          <p>Once the contract address is live, copy it from this page and paste it into Uniswap on the Ethereum network.</p>
+        </article>
+        <article class="card glass step reveal">
+          <span class="step-n mono">04</span>
+          <div class="step-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h11l-3-3M17 17H6l3 3"/></svg></div>
+          <h3>Swap ETH for $Cheese</h3>
+          <p>Set your slippage, confirm the swap in your wallet, and welcome the glowing Cheese Tiger.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner glass">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="치즈호랑이 logo" width="48" height="48" loading="lazy" />
+        <div>
+          <div class="kr footer-kr">치즈호랑이</div>
+          <div class="mono footer-tick">$Cheese / Ethereum ERC-20</div>
+        </div>
+      </div>
+      <div class="footer-socials">
+        <a class="social-link btn btn-ghost btn-sm" data-social="x" href="#" target="_blank" rel="noopener" hidden>X</a>
+        <a class="social-link btn btn-ghost btn-sm" data-social="telegram" href="#" target="_blank" rel="noopener" hidden>Telegram</a>
+      </div>
+      <p class="footer-note"><span class="kr">치즈호랑이</span> ($Cheese) is a meme token created for entertainment. Crypto is volatile. Do your own research.</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
