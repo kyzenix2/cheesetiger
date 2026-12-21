@@ -6,9 +6,9 @@ window.SITE_CONFIG = {
   standard: "ERC-20",
 
   // Verified Ethereum Mainnet contract address.
-  ca: "0x7ce818db6be19f45972aa116ad2f3d098855106d",
+  ca: "0x778274c50718c89CD8AFb73c811e7edd4B3e382E",
 
   // Official Ethereum socials. Leave empty to keep the buttons hidden.
-  xUrl: "https://x.com/CheeseTigerX",
+  xUrl: "https://x.com/cheeseTiger_X",
   telegramUrl: ""
 };
