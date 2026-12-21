@@ -245,3 +245,35 @@ body.has-pointer .spotlight{opacity:1}
   .brand-text .kr{font-size:18px}
   .token-specs{grid-template-columns:1fr}
 }
+
+/* Original Instagram meme assets (portrait photos) */
+.art-frame{max-width:470px;margin-left:auto}
+.art-frame img{aspect-ratio:1122/1402;object-fit:cover;object-position:center 60%}
+.ig-gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:14px;background:radial-gradient(circle at 50% 0%,rgba(255,150,60,.14),transparent 65%),rgba(0,0,0,.25)}
+.ig-shot{position:relative;margin:0;border-radius:22px;overflow:hidden;border:1px solid var(--line-2);box-shadow:0 24px 60px -28px rgba(255,110,20,.55)}
+.card-media.ig-gallery .ig-shot img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 62%;display:block}
+.ig-shot figcaption{position:absolute;left:12px;top:12px;padding:6px 12px;border-radius:999px;font-family:"JetBrains Mono",monospace;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff3e4;background:rgba(12,8,6,.62);border:1px solid rgba(255,210,160,.22);backdrop-filter:blur(10px)}
+.bento-d .card-media.tall{align-self:stretch;display:flex;align-items:center;justify-content:center;padding:18px;background:radial-gradient(circle at 50% 40%,rgba(255,150,60,.16),transparent 70%)}
+.bento-d .card-media.tall img{width:auto;max-width:100%;height:auto;max-height:520px;aspect-ratio:904/1130;border-radius:22px;border:1px solid var(--line-2)}
+.lab-cat{width:auto;max-width:340px}
+.lab-cat img{width:auto;max-width:100%;max-height:440px;aspect-ratio:1122/1402}
+.origin-link{display:flex;align-items:center;gap:14px;margin-top:22px;padding:14px 16px;border-radius:20px;text-decoration:none;color:var(--cream);background:linear-gradient(140deg,rgba(255,190,120,.12),rgba(255,255,255,.03));border:1px solid rgba(255,200,140,.24);box-shadow:0 18px 40px -26px rgba(255,120,30,.7),inset 0 1px 0 rgba(255,255,255,.06);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.origin-link:hover{transform:translateY(-2px);border-color:rgba(255,190,120,.55);box-shadow:0 22px 50px -22px rgba(255,120,30,.85),inset 0 1px 0 rgba(255,255,255,.08)}
+.origin-icon{flex:0 0 auto;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;color:#ffd9a8;background:linear-gradient(140deg,rgba(255,160,60,.28),rgba(255,80,120,.14));border:1px solid rgba(255,200,140,.28)}
+.origin-text{display:flex;flex-direction:column;gap:3px;min-width:0}
+.origin-kicker{font-family:"JetBrains Mono",monospace;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
+.origin-title{font-weight:800;font-size:15.5px;line-height:1.25}
+.origin-note{font-size:12.5px;line-height:1.45;opacity:.72}
+.origin-arrow{flex:0 0 auto;margin-left:auto;color:var(--amber)}
+@media (max-width:1024px){.art-frame{margin-left:auto;margin-right:auto}}
+@media (max-width:480px){.ig-gallery{gap:10px;padding:10px}.ig-shot{border-radius:16px}.origin-link{gap:10px;padding:12px}.origin-icon{width:38px;height:38px}}
+
+/* Mobile: keep hero content inside the viewport (no clipped CA / copy) */
+.hero-copy,.hero-art{min-width:0;max-width:100%}
+.ca-value{overflow-wrap:anywhere;word-break:break-all;min-width:0}
+.token-ca-box code{white-space:normal;overflow-wrap:anywhere;word-break:break-all}
+@media (max-width:760px){
+  .ca-chip{display:flex;width:100%}
+  .ca-value{font-size:13.5px}
+  .token-ca-box code{white-space:normal;overflow-wrap:anywhere;word-break:break-all;font-size:17px}
+}
