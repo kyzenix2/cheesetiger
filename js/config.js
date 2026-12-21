@@ -1,14 +1,14 @@
-// Site configuration. Update these values when the Ethereum launch details are ready.
+// Site configuration for 치즈호랑이 ($Cheese) on Ethereum.
 window.SITE_CONFIG = {
   tokenName: "치즈호랑이",
   ticker: "Cheese",
   chain: "Ethereum",
   standard: "ERC-20",
 
-  // Ethereum contract address. Keep "TBA" until launch.
-  ca: "TBA",
+  // Verified Ethereum Mainnet contract address.
+  ca: "0x7ce818db6be19f45972aa116ad2f3d098855106d",
 
   // Official Ethereum socials. Leave empty to keep the buttons hidden.
-  xUrl: "",
+  xUrl: "https://x.com/CheeseTigerX",
   telegramUrl: ""
 };
