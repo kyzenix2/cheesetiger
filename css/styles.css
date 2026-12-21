@@ -300,3 +300,24 @@ body.has-pointer .spotlight{opacity:1}
   .ca-chip .ca-value{white-space:normal;word-break:break-all;font-size:12.5px}
   .ca-chip .btn-copy{grid-column:1 / -1;width:100%;justify-content:center;margin-left:0}
 }
+
+/* Sleek single-row Hero CA bar & balanced Token CA card */
+.ca-chip{display:inline-flex;align-items:center;gap:12px;flex-wrap:nowrap;width:fit-content;max-width:100%;padding:8px 10px 8px 12px;border-radius:16px}
+.ca-chip .ca-label{flex:0 0 auto;border-radius:8px;padding:5px 9px;font-size:11px;letter-spacing:.08em}
+.ca-chip .ca-value{font-size:13.5px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;word-break:normal;overflow-wrap:normal}
+.ca-chip .btn-copy{flex:0 0 auto;margin-left:4px;padding:8px 14px;border-radius:11px;font-size:13px;white-space:nowrap}
+
+.token-ca-box{padding:18px 20px;border-radius:16px;display:flex;align-items:center}
+.token-ca-box code{font-size:clamp(13px,1.25vw,16.5px);line-height:1.35;white-space:nowrap;overflow-wrap:normal;word-break:normal;letter-spacing:-.01em}
+.token-actions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;width:100%}
+.token-actions .btn{width:100%;justify-content:center;padding:11px 10px;font-size:13.5px;white-space:nowrap}
+
+@media (max-width:960px){
+  .token-ca-box code{white-space:normal;word-break:break-all;font-size:15px}
+  .token-actions{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:680px){
+  .ca-chip{display:grid;grid-template-columns:auto 1fr;gap:10px;width:100%;padding:12px;border-radius:16px}
+  .ca-chip .ca-value{white-space:normal;word-break:break-all;font-size:12.5px}
+  .ca-chip .btn-copy{grid-column:1 / -1;width:100%;justify-content:center;margin-left:0}
+}
