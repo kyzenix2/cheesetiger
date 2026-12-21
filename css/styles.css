@@ -289,3 +289,14 @@ body.has-pointer .spotlight{opacity:1}
 .ig-viral-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 15px;font-size:13.5px;font-weight:700;background:linear-gradient(135deg,rgba(255,175,95,.14),rgba(255,255,255,.03));border-top:1px solid rgba(255,200,140,.14)}
 .ig-viral-left{display:inline-flex;align-items:center;gap:8px}
 .ig-viral-arrow{color:var(--amber);flex:0 0 auto}
+
+/* Sleek single-row Hero CA bar */
+.ca-chip{display:inline-flex;align-items:center;gap:12px;flex-wrap:nowrap;width:fit-content;max-width:100%;padding:8px 10px 8px 12px;border-radius:16px}
+.ca-chip .ca-label{flex:0 0 auto;border-radius:8px;padding:5px 9px;font-size:11px;letter-spacing:.08em}
+.ca-chip .ca-value{font-size:13.5px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;word-break:normal;overflow-wrap:normal}
+.ca-chip .btn-copy{flex:0 0 auto;margin-left:4px;padding:8px 14px;border-radius:11px;font-size:13px;white-space:nowrap}
+@media (max-width:680px){
+  .ca-chip{display:grid;grid-template-columns:auto 1fr;gap:10px;width:100%;padding:12px;border-radius:16px}
+  .ca-chip .ca-value{white-space:normal;word-break:break-all;font-size:12.5px}
+  .ca-chip .btn-copy{grid-column:1 / -1;width:100%;justify-content:center;margin-left:0}
+}
